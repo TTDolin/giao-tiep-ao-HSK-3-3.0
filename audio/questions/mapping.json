@@ -1,0 +1,1208 @@
+{
+  "bai-1": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 1.795,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 2.233,
+      "end": 3.755,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 4.201,
+      "end": 5.182,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 5.629,
+      "end": 8.69,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 9.126,
+      "end": 11.81,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 12.239,
+      "end": 13.917,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 14.366,
+      "end": 17.376,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 17.817,
+      "end": 19.759,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 20.189,
+      "end": 22.189,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 22.614,
+      "end": 24.488,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 11,
+      "start": 24.92,
+      "end": 28.569,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 12,
+      "start": 29.005,
+      "end": 30.244,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 13,
+      "start": 30.684,
+      "end": 32.556,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 14,
+      "start": 32.993,
+      "end": 36.112,
+      "source": "audio/bai-1.mp3"
+    },
+    {
+      "sentence": 15,
+      "start": 36.545,
+      "end": 38.016,
+      "source": "audio/bai-1.mp3"
+    }
+  ],
+  "bai-2": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 2.979,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 3.413,
+      "end": 5.101,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 5.54,
+      "end": 7.018,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 7.447,
+      "end": 9.985,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 10.416,
+      "end": 12.086,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 12.52,
+      "end": 14.132,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 14.573,
+      "end": 15.886,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 16.317,
+      "end": 18.344,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 18.783,
+      "end": 20.299,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 20.75,
+      "end": 23.494,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 11,
+      "start": 23.931,
+      "end": 25.431,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 12,
+      "start": 25.88,
+      "end": 29.306,
+      "source": "audio/bai-2.mp3"
+    },
+    {
+      "sentence": 13,
+      "start": 29.794,
+      "end": 31.632,
+      "source": "audio/bai-2.mp3"
+    }
+  ],
+  "bai-3": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 1.424,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 1.859,
+      "end": 3.855,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 4.286,
+      "end": 6.543,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 6.971,
+      "end": 9.807,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 10.253,
+      "end": 13.043,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 13.481,
+      "end": 15.264,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 15.691,
+      "end": 18.121,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 18.565,
+      "end": 21.505,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 21.954,
+      "end": 24.841,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 25.267,
+      "end": 30.436,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 11,
+      "start": 30.89,
+      "end": 35.524,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 12,
+      "start": 35.956,
+      "end": 38.286,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 13,
+      "start": 38.715,
+      "end": 40.49,
+      "source": "audio/bai-3.mp3"
+    },
+    {
+      "sentence": 14,
+      "start": 40.938,
+      "end": 43.344,
+      "source": "audio/bai-3.mp3"
+    }
+  ],
+  "bai-4": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 1.244,
+      "source": "audio/bai-4.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 1.679,
+      "end": 4.602,
+      "source": "audio/bai-4.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 5.04,
+      "end": 7.372,
+      "source": "audio/bai-4.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 7.805,
+      "end": 9.011,
+      "source": "audio/bai-4.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 9.479,
+      "end": 12.363,
+      "source": "audio/bai-4.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 12.783,
+      "end": 15.344,
+      "source": "audio/bai-4.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 15.772,
+      "end": 18.696,
+      "source": "audio/bai-4.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 19.138,
+      "end": 20.59,
+      "source": "audio/bai-4.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 21.025,
+      "end": 23.938,
+      "source": "audio/bai-4.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 24.39,
+      "end": 26.424,
+      "source": "audio/bai-4.mp3"
+    }
+  ],
+  "bai-5": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 2.026,
+      "source": "audio/bai-5.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 2.458,
+      "end": 5.014,
+      "source": "audio/bai-5.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 5.451,
+      "end": 7.78,
+      "source": "audio/bai-5.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 8.219,
+      "end": 9.761,
+      "source": "audio/bai-5.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 10.208,
+      "end": 13.863,
+      "source": "audio/bai-5.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 14.306,
+      "end": 16.052,
+      "source": "audio/bai-5.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 16.483,
+      "end": 18.585,
+      "source": "audio/bai-5.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 19.022,
+      "end": 20.805,
+      "source": "audio/bai-5.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 21.238,
+      "end": 23.448,
+      "source": "audio/bai-5.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 23.883,
+      "end": 27.456,
+      "source": "audio/bai-5.mp3"
+    }
+  ],
+  "bai-6": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 1.99,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 2.428,
+      "end": 3.717,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 4.154,
+      "end": 5.267,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 5.725,
+      "end": 7.681,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 8.132,
+      "end": 11.702,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 12.146,
+      "end": 15.103,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 15.533,
+      "end": 16.584,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 17.036,
+      "end": 21.568,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 21.998,
+      "end": 24.647,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 25.077,
+      "end": 27.995,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 11,
+      "start": 28.427,
+      "end": 32.141,
+      "source": "audio/bai-6.mp3"
+    },
+    {
+      "sentence": 12,
+      "start": 32.569,
+      "end": 35.208,
+      "source": "audio/bai-6.mp3"
+    }
+  ],
+  "bai-7": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 4.548,
+      "source": "audio/bai-7.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 4.971,
+      "end": 6.738,
+      "source": "audio/bai-7.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 7.194,
+      "end": 8.974,
+      "source": "audio/bai-7.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 9.411,
+      "end": 11.782,
+      "source": "audio/bai-7.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 12.239,
+      "end": 14.823,
+      "source": "audio/bai-7.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 15.264,
+      "end": 18.35,
+      "source": "audio/bai-7.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 18.784,
+      "end": 20.322,
+      "source": "audio/bai-7.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 20.76,
+      "end": 22.525,
+      "source": "audio/bai-7.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 22.962,
+      "end": 26.258,
+      "source": "audio/bai-7.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 26.7,
+      "end": 29.904,
+      "source": "audio/bai-7.mp3"
+    }
+  ],
+  "bai-8": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 1.446,
+      "source": "audio/bai-8.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 1.887,
+      "end": 3.785,
+      "source": "audio/bai-8.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 4.222,
+      "end": 6.692,
+      "source": "audio/bai-8.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 7.149,
+      "end": 8.62,
+      "source": "audio/bai-8.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 9.06,
+      "end": 11.833,
+      "source": "audio/bai-8.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 12.295,
+      "end": 16.149,
+      "source": "audio/bai-8.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 16.571,
+      "end": 18.394,
+      "source": "audio/bai-8.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 18.824,
+      "end": 20.728,
+      "source": "audio/bai-8.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 21.165,
+      "end": 23.453,
+      "source": "audio/bai-8.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 23.893,
+      "end": 25.008,
+      "source": "audio/bai-8.mp3"
+    }
+  ],
+  "bai-9": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 1.788,
+      "source": "audio/bai-9.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 2.234,
+      "end": 3.648,
+      "source": "audio/bai-9.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 4.098,
+      "end": 5.834,
+      "source": "audio/bai-9.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 6.27,
+      "end": 7.885,
+      "source": "audio/bai-9.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 8.319,
+      "end": 10.342,
+      "source": "audio/bai-9.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 10.781,
+      "end": 12.652,
+      "source": "audio/bai-9.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 13.099,
+      "end": 15.172,
+      "source": "audio/bai-9.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 15.596,
+      "end": 19.906,
+      "source": "audio/bai-9.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 20.331,
+      "end": 21.558,
+      "source": "audio/bai-9.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 21.995,
+      "end": 23.688,
+      "source": "audio/bai-9.mp3"
+    }
+  ],
+  "bai-10": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 2.852,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 3.284,
+      "end": 5.465,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 5.904,
+      "end": 8.455,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 8.895,
+      "end": 10.265,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 10.702,
+      "end": 12.789,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 13.228,
+      "end": 14.676,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 15.114,
+      "end": 16.828,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 17.261,
+      "end": 20.219,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 20.654,
+      "end": 22.199,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 22.667,
+      "end": 24.922,
+      "source": "audio/bai-10.mp3"
+    },
+    {
+      "sentence": 11,
+      "start": 25.357,
+      "end": 29.304,
+      "source": "audio/bai-10.mp3"
+    }
+  ],
+  "bai-11": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 3.353,
+      "source": "audio/bai-11.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 3.785,
+      "end": 6.001,
+      "source": "audio/bai-11.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 6.448,
+      "end": 9.092,
+      "source": "audio/bai-11.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 9.521,
+      "end": 10.67,
+      "source": "audio/bai-11.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 11.117,
+      "end": 13.298,
+      "source": "audio/bai-11.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 13.753,
+      "end": 16.709,
+      "source": "audio/bai-11.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 17.167,
+      "end": 19.32,
+      "source": "audio/bai-11.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 19.761,
+      "end": 23.489,
+      "source": "audio/bai-11.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 23.93,
+      "end": 25.942,
+      "source": "audio/bai-11.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 26.375,
+      "end": 29.688,
+      "source": "audio/bai-11.mp3"
+    }
+  ],
+  "bai-12": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 3.077,
+      "source": "audio/bai-12.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 3.507,
+      "end": 7.219,
+      "source": "audio/bai-12.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 7.652,
+      "end": 9.74,
+      "source": "audio/bai-12.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 10.208,
+      "end": 12.455,
+      "source": "audio/bai-12.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 12.892,
+      "end": 14.223,
+      "source": "audio/bai-12.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 14.671,
+      "end": 16.59,
+      "source": "audio/bai-12.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 17.021,
+      "end": 19.905,
+      "source": "audio/bai-12.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 20.346,
+      "end": 24.116,
+      "source": "audio/bai-12.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 24.563,
+      "end": 26.061,
+      "source": "audio/bai-12.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 26.499,
+      "end": 29.28,
+      "source": "audio/bai-12.mp3"
+    }
+  ],
+  "bai-13": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 2.392,
+      "source": "audio/bai-13.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 2.842,
+      "end": 8.184,
+      "source": "audio/bai-13.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 8.645,
+      "end": 9.865,
+      "source": "audio/bai-13.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 10.296,
+      "end": 11.926,
+      "source": "audio/bai-13.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 12.362,
+      "end": 15.653,
+      "source": "audio/bai-13.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 16.09,
+      "end": 18.056,
+      "source": "audio/bai-13.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 18.498,
+      "end": 19.641,
+      "source": "audio/bai-13.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 20.084,
+      "end": 23.055,
+      "source": "audio/bai-13.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 23.486,
+      "end": 25.598,
+      "source": "audio/bai-13.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 26.039,
+      "end": 27.096,
+      "source": "audio/bai-13.mp3"
+    }
+  ],
+  "bai-14": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 3.079,
+      "source": "audio/bai-14.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 3.519,
+      "end": 5.402,
+      "source": "audio/bai-14.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 5.843,
+      "end": 7.673,
+      "source": "audio/bai-14.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 8.121,
+      "end": 10.243,
+      "source": "audio/bai-14.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 10.68,
+      "end": 14.039,
+      "source": "audio/bai-14.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 14.486,
+      "end": 16.014,
+      "source": "audio/bai-14.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 16.442,
+      "end": 18.234,
+      "source": "audio/bai-14.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 18.673,
+      "end": 21.623,
+      "source": "audio/bai-14.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 22.047,
+      "end": 23.31,
+      "source": "audio/bai-14.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 23.723,
+      "end": 25.728,
+      "source": "audio/bai-14.mp3"
+    }
+  ],
+  "bai-15": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 3.723,
+      "source": "audio/bai-15.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 4.158,
+      "end": 5.911,
+      "source": "audio/bai-15.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 6.342,
+      "end": 8.111,
+      "source": "audio/bai-15.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 8.555,
+      "end": 10.35,
+      "source": "audio/bai-15.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 10.773,
+      "end": 12.143,
+      "source": "audio/bai-15.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 12.579,
+      "end": 14.499,
+      "source": "audio/bai-15.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 14.928,
+      "end": 19.78,
+      "source": "audio/bai-15.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 20.22,
+      "end": 22.085,
+      "source": "audio/bai-15.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 22.546,
+      "end": 24.484,
+      "source": "audio/bai-15.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 24.926,
+      "end": 28.92,
+      "source": "audio/bai-15.mp3"
+    }
+  ],
+  "bai-16": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 3.168,
+      "source": "audio/bai-16.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 3.607,
+      "end": 6.86,
+      "source": "audio/bai-16.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 7.309,
+      "end": 9.609,
+      "source": "audio/bai-16.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 10.05,
+      "end": 13.363,
+      "source": "audio/bai-16.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 13.809,
+      "end": 15.716,
+      "source": "audio/bai-16.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 16.151,
+      "end": 17.677,
+      "source": "audio/bai-16.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 18.111,
+      "end": 20.115,
+      "source": "audio/bai-16.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 20.547,
+      "end": 23.741,
+      "source": "audio/bai-16.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 24.169,
+      "end": 27.428,
+      "source": "audio/bai-16.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 27.874,
+      "end": 28.968,
+      "source": "audio/bai-16.mp3"
+    }
+  ],
+  "bai-17": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 4.064,
+      "source": "audio/bai-17.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 4.54,
+      "end": 7.678,
+      "source": "audio/bai-17.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 8.111,
+      "end": 9.571,
+      "source": "audio/bai-17.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 10.003,
+      "end": 12.87,
+      "source": "audio/bai-17.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 13.309,
+      "end": 16.203,
+      "source": "audio/bai-17.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 16.648,
+      "end": 19.194,
+      "source": "audio/bai-17.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 19.646,
+      "end": 23.502,
+      "source": "audio/bai-17.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 23.947,
+      "end": 28.881,
+      "source": "audio/bai-17.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 29.349,
+      "end": 32.144,
+      "source": "audio/bai-17.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 32.572,
+      "end": 34.176,
+      "source": "audio/bai-17.mp3"
+    }
+  ],
+  "bai-18": [
+    {
+      "sentence": 1,
+      "start": 0,
+      "end": 1.32,
+      "source": "audio/bai-18.mp3"
+    },
+    {
+      "sentence": 2,
+      "start": 1.757,
+      "end": 3.749,
+      "source": "audio/bai-18.mp3"
+    },
+    {
+      "sentence": 3,
+      "start": 4.174,
+      "end": 5.947,
+      "source": "audio/bai-18.mp3"
+    },
+    {
+      "sentence": 4,
+      "start": 6.376,
+      "end": 9.529,
+      "source": "audio/bai-18.mp3"
+    },
+    {
+      "sentence": 5,
+      "start": 9.958,
+      "end": 11.41,
+      "source": "audio/bai-18.mp3"
+    },
+    {
+      "sentence": 6,
+      "start": 11.851,
+      "end": 15.887,
+      "source": "audio/bai-18.mp3"
+    },
+    {
+      "sentence": 7,
+      "start": 16.321,
+      "end": 17.826,
+      "source": "audio/bai-18.mp3"
+    },
+    {
+      "sentence": 8,
+      "start": 18.266,
+      "end": 19.395,
+      "source": "audio/bai-18.mp3"
+    },
+    {
+      "sentence": 9,
+      "start": 19.854,
+      "end": 23.809,
+      "source": "audio/bai-18.mp3"
+    },
+    {
+      "sentence": 10,
+      "start": 24.24,
+      "end": 27.072,
+      "source": "audio/bai-18.mp3"
+    }
+  ]
+}
